@@ -101,8 +101,10 @@ export const transformData = (data) => {
 
         const tax450084 = sumField(seq, FIELD_MAP.TAX_450084);
         const tax306200 = sumField(seq, FIELD_MAP.TAX_306200);
+        const cbpgTax = sumField(seq, FIELD_MAP.CBPG_TAX);
+        const et = sumField(seq, FIELD_MAP.ET);
 
-        const totalAmount = tax450084 + tax306200;
+        const totalAmount = tax450084 + tax306200 + cbpgTax + et;
 
         output.push({
           "Bank Acct.": "",
@@ -114,6 +116,8 @@ export const transformData = (data) => {
           "Line item text": text,
           "import tax 450084": tax450084,
           "import tax 306200": tax306200,
+          "CBPG tax": cbpgTax,
+          "environment tax": et,
         });
       });
     });

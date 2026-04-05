@@ -5,4 +5,6 @@ export const FIELD_MAP = {
 
   TAX_450084: "Import tax",
   TAX_306200: "Import VAT",
+  CBPG_TAX: "CBPG TAX",
+  ET: "Environment tax",
 };
